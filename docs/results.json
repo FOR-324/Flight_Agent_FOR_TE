@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "origin": "ICN",
  "currency": "KRW",
  "rows": [
@@ -1138,6 +1138,22 @@
    "arr": "18:30",
    "google": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI2LTEyLTE0agcIARIDSUNOcgcIARIDS0lYGh4SCjIwMjYtMTItMTdqBwgBEgNLSVhyBwgBEgNJQ05AAUgBYIC1GHABmAEB&tfu=EgIIAQ",
    "sky": "https://www.skyscanner.co.kr/transport/flights/icn/kix/261214/261217/"
+  },
+  {
+   "seen": "2026-12-03",
+   "dest": "HRB",
+   "name": "하얼빈 시",
+   "price": 385550,
+   "out": "2026-12-13",
+   "ret": "2026-12-16",
+   "airlines": [
+    "OZ"
+   ],
+   "stops": 0,
+   "dep": "12:20",
+   "arr": "13:35",
+   "google": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDSUNOcgcIARIDSFJCGh4SCjIwMjYtMTItMTZqBwgBEgNIUkJyBwgBEgNJQ05AAUgBYIC1GHABmAEB&tfu=EgIIAQ",
+   "sky": "https://www.skyscanner.co.kr/transport/flights/icn/hrb/261213/261216/"
   }
  ]
 }
