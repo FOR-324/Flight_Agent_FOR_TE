@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "origin": "ICN",
  "currency": "KRW",
  "rows": [
@@ -1170,6 +1170,22 @@
    "arr": "09:45",
    "google": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAxLTE3agcIARIDSUNOcgcIARIDUEVLGh4SCjIwMjctMDEtMjNqBwgBEgNQRUtyBwgBEgNJQ05AAUgBYIC1GHABmAEB&tfu=EgIIAQ",
    "sky": "https://www.skyscanner.co.kr/transport/flights/icn/pek/270117/270123/"
+  },
+  {
+   "seen": "2026-12-06",
+   "dest": "TPE",
+   "name": "타이베이",
+   "price": 371033,
+   "out": "2026-12-10",
+   "ret": "2026-12-15",
+   "airlines": [
+    "KE"
+   ],
+   "stops": 0,
+   "dep": "16:20",
+   "arr": "18:10",
+   "google": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDSUNOcgcIARIDVFBFGh4SCjIwMjYtMTItMTVqBwgBEgNUUEVyBwgBEgNJQ05AAUgBYIC1GHABmAEB&tfu=EgIIAQ",
+   "sky": "https://www.skyscanner.co.kr/transport/flights/icn/tpe/261210/261215/"
   }
  ]
 }
