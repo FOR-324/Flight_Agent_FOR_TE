@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "origin": "ICN",
  "currency": "KRW",
  "rows": [
@@ -1202,6 +1202,38 @@
    "arr": "17:00",
    "google": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAxLTE5agcIARIDSUNOcgcIARIDS0lYGh4SCjIwMjctMDEtMjVqBwgBEgNLSVhyBwgBEgNJQ05AAUgBYIC1GHABmAEB&tfu=EgIIAQ",
    "sky": "https://www.skyscanner.co.kr/transport/flights/icn/kix/270119/270125/"
+  },
+  {
+   "seen": "2026-12-10",
+   "dest": "HGH",
+   "name": "항저우 시",
+   "price": 385193,
+   "out": "2026-12-11",
+   "ret": "2026-12-16",
+   "airlines": [
+    "CA"
+   ],
+   "stops": 0,
+   "dep": "13:35",
+   "arr": "15:05",
+   "google": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDSUNOcgcIARIDSEdIGh4SCjIwMjYtMTItMTZqBwgBEgNIR0hyBwgBEgNJQ05AAUgBYIC1GHABmAEB&tfu=EgIIAQ",
+   "sky": "https://www.skyscanner.co.kr/transport/flights/icn/hgh/261211/261216/"
+  },
+  {
+   "seen": "2026-12-10",
+   "dest": "PEK",
+   "name": "베이징",
+   "price": 330900,
+   "out": "2027-01-22",
+   "ret": "2027-01-28",
+   "airlines": [
+    "KE"
+   ],
+   "stops": 0,
+   "dep": "08:20",
+   "arr": "09:45",
+   "google": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAxLTIyagcIARIDSUNOcgcIARIDUEVLGh4SCjIwMjctMDEtMjhqBwgBEgNQRUtyBwgBEgNJQ05AAUgBYIC1GHABmAEB&tfu=EgIIAQ",
+   "sky": "https://www.skyscanner.co.kr/transport/flights/icn/pek/270122/270128/"
   }
  ]
 }
