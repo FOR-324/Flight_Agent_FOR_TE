@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "origin": "ICN",
  "currency": "KRW",
  "rows": [
@@ -1250,6 +1250,22 @@
    "arr": "09:15",
    "google": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAxLTI2agcIARIDSUNOcgcIARIDS0lYGh4SCjIwMjctMDItMDFqBwgBEgNLSVhyBwgBEgNJQ05AAUgBYIC1GHABmAEB&tfu=EgIIAQ",
    "sky": "https://www.skyscanner.co.kr/transport/flights/icn/kix/270126/270201/"
+  },
+  {
+   "seen": "2026-12-16",
+   "dest": "KIX",
+   "name": "오사카시",
+   "price": 350254,
+   "out": "2027-01-28",
+   "ret": "2027-02-03",
+   "airlines": [
+    "KE"
+   ],
+   "stops": 0,
+   "dep": "16:40",
+   "arr": "18:30",
+   "google": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAxLTI4agcIARIDSUNOcgcIARIDS0lYGh4SCjIwMjctMDItMDNqBwgBEgNLSVhyBwgBEgNJQ05AAUgBYIC1GHABmAEB&tfu=EgIIAQ",
+   "sky": "https://www.skyscanner.co.kr/transport/flights/icn/kix/270128/270203/"
   }
  ]
 }
