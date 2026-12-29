@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "origin": "ICN",
  "currency": "KRW",
  "rows": [
@@ -1282,6 +1282,22 @@
    "arr": "14:55",
    "google": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAxLTE2agcIARIDSUNOcgcIARIDSEdIGh4SCjIwMjctMDEtMjNqBwgBEgNIR0hyBwgBEgNJQ05AAUgBYIC1GHABmAEB&tfu=EgIIAQ",
    "sky": "https://www.skyscanner.co.kr/transport/flights/icn/hgh/270116/270123/"
+  },
+  {
+   "seen": "2026-12-29",
+   "dest": "HGH",
+   "name": "항저우 시",
+   "price": 386446,
+   "out": "2027-01-19",
+   "ret": "2027-01-26",
+   "airlines": [
+    "CA"
+   ],
+   "stops": 0,
+   "dep": "13:35",
+   "arr": "15:05",
+   "google": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhoeEgoyMDI3LTAxLTE5agcIARIDSUNOcgcIARIDSEdIGh4SCjIwMjctMDEtMjZqBwgBEgNIR0hyBwgBEgNJQ05AAUgBYIC1GHABmAEB&tfu=EgIIAQ",
+   "sky": "https://www.skyscanner.co.kr/transport/flights/icn/hgh/270119/270126/"
   }
  ]
 }
